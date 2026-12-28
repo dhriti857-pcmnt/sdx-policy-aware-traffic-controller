@@ -1,0 +1,21 @@
+[
+  {
+    "source": "A",
+    "destination": "B",
+    "protocol": "TCP",
+    "action": "allow"
+  },
+  {
+    "source": "C",
+    "destination": "B",
+    "protocol": "UDP",
+    "action": "block"
+  },
+  {
+    "source": "A",
+    "destination": "D",
+    "protocol": "TCP",
+    "action": "redirect",
+    "via": "C"
+  }
+]
